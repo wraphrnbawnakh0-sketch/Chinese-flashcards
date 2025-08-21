@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chinese Flashcards</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Chinese Flashcards</h1>
+  <div id="menu">
+    <button onclick="loadCategory('numbers')">ตัวเลข</button>
+    <button onclick="loadCategory('nouns')">คำนาม</button>
+    <button onclick="loadCategory('verbs')">คำกริยา</button>
+    <button onclick="loadCategory('places')">สถานที่</button>
+    <button onclick="loadCategory('adjectives')">คำคุณศัพท์</button>
+  </div>
+  <div id="flashcard" onclick="flipCard()">
+    <div id="front"></div>
+    <div id="back"></div>
+  </div>
+  <script src="words.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
